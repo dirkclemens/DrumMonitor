@@ -163,7 +163,7 @@ struct DeviationMeterView: View {
         return String(format: "%+.0f ms", value)
     }
 
-    private func metricBlock(title: String, value: String) -> some View {
+    private func metricBlock(title: LocalizedStringKey, value: String) -> some View {
         VStack(spacing: 2) {
             Text(title)
                 .font(.caption2)

@@ -261,16 +261,16 @@ struct OscilloscopeView: View {
 extension MIDIManager {
     func drumPadName(for note: UInt8) -> String {
         switch note {
-        case 36: return "Kick"
-        case 38, 40: return "Snare"
-        case 42, 44: return "Hi-Hat"
-        case 46: return "Open HH"
-        case 41, 43: return "Low Tom"
-        case 45, 47: return "Mid Tom"
-        case 48, 50: return "High Tom"
-        case 49, 57: return "Crash"
-        case 51, 59: return "Ride"
-        default: return "Pad \(note)"
+        case 36: return String(localized: "Kick")
+        case 38, 40: return String(localized: "Snare")
+        case 42, 44: return String(localized: "Hi-Hat")
+        case 46: return String(localized: "Open HH")
+        case 41, 43: return String(localized: "Low Tom")
+        case 45, 47: return String(localized: "Mid Tom")
+        case 48, 50: return String(localized: "High Tom")
+        case 49, 57: return String(localized: "Crash")
+        case 51, 59: return String(localized: "Ride")
+        default: return String(localized: "Pad \(note)")
         }
     }
 }

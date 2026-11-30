@@ -8,11 +8,11 @@
 import SwiftUI
 
 struct ViewContainer<Content: View>: View {
-        let title: String
-        let footer: String
+        let title: LocalizedStringKey
+        let footer: LocalizedStringKey
         let content: Content
 
-        init(title: String, footer: String, @ViewBuilder content: () -> Content) {
+        init(title: LocalizedStringKey, footer: LocalizedStringKey, @ViewBuilder content: () -> Content) {
             self.title = title
             self.footer = footer
             self.content = content()

@@ -9,6 +9,7 @@ struct PracticeControlView: View {
                 HStack {
                     Text("Focus Pad")
                         .font(.caption)
+                        .fixedSize()
                     Picker("Focus Pad", selection: $midiManager.focusPad) {
                         Text("All").tag(UInt8?.none)
                         ForEach(midiManager.seenNotes, id: \.self) { note in
@@ -16,28 +17,33 @@ struct PracticeControlView: View {
                                 .tag(UInt8?.some(note))
                         }
                     }
+                    .labelsHidden()
                     .frame(width: 160)
                 }
 
                 HStack {
                     Text("Mode")
                         .font(.caption)
+                        .fixedSize()
                     Picker("Mode", selection: $midiManager.practiceMode) {
                         ForEach(PracticeMode.allCases) { mode in
-                            Text(mode.rawValue).tag(mode)
+                            Text(mode.title).tag(mode)
                         }
                     }
                     .pickerStyle(.segmented)
+                    .labelsHidden()
                 }
 
                 HStack {
                     Text("Subdivision")
                         .font(.caption)
+                        .fixedSize()
                     Picker("Subdivision", selection: $midiManager.subdivision) {
                         Text("1/4").tag(1)
                         Text("1/8").tag(2)
                         Text("1/16").tag(4)
                     }
+                    .labelsHidden()
                     .frame(width: 140)
                 }
 

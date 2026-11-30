@@ -119,7 +119,7 @@ struct TimingAccuracyScoreView: View {
         return weighted / total
     }
 
-    private func metricBlock(title: String, value: String) -> some View {
+    private func metricBlock(title: LocalizedStringKey, value: String) -> some View {
         VStack(spacing: 2) {
             Text(title)
                 .font(.caption2)
@@ -130,7 +130,7 @@ struct TimingAccuracyScoreView: View {
         }
     }
 
-    private func scoreBucket(title: String, range: String, count: Int, color: Color) -> some View {
+    private func scoreBucket(title: LocalizedStringKey, range: String, count: Int, color: Color) -> some View {
         VStack(spacing: 2) {
             Text(title)
                 .font(.caption2)

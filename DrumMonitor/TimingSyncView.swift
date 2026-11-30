@@ -15,7 +15,7 @@ struct TimingSyncView: View {
     @State private var isListening = false
     @State private var currentDeviation: Double = 0
     @State private var averageDeviation: Double = 0
-    @State private var accuracy: String = "Perfect"
+    @State private var accuracy: String = String(localized: "Perfect")
     @State private var deviationColor: Color = .green
     
     var body: some View {
@@ -168,19 +168,19 @@ struct TimingSyncView: View {
         
         switch absDeviation {
         case 0..<10:
-            accuracy = "Perfect!"
+            accuracy = String(localized: "Perfect!")
             deviationColor = .green
         case 10..<25:
-            accuracy = "Excellent"
+            accuracy = String(localized: "Excellent")
             deviationColor = .yellow
         case 25..<50:
-            accuracy = "Good"
+            accuracy = String(localized: "Good")
             deviationColor = .orange
         case 50..<100:
-            accuracy = "Fair"
+            accuracy = String(localized: "Fair")
             deviationColor = .red
         default:
-            accuracy = "Needs Work"
+            accuracy = String(localized: "Needs Work")
             deviationColor = .red
         }
     }
@@ -191,7 +191,7 @@ struct TimingSyncView: View {
         lastMidiTime = nil
         currentDeviation = 0
         averageDeviation = 0
-        accuracy = "Perfect"
+        accuracy = String(localized: "Perfect")
     }
     
     private func recordMetronomeTick(at time: Date) {

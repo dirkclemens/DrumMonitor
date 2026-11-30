@@ -98,6 +98,7 @@
 			knownRegions = (
 				en,
 				Base,
+				de,
 			);
 			mainGroup = 43CDF3A72ED779D600D9E202;
 			minimizedProjectReferenceProxies = 1;
@@ -303,7 +304,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				INFOPLIST_KEY_NSMicrophoneUsageDescription = "ist notwendig";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "DrumMonitor plays the metronome click through the audio system; it does not record anything.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -343,7 +344,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				INFOPLIST_KEY_NSMicrophoneUsageDescription = "ist notwendig";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "DrumMonitor plays the metronome click through the audio system; it does not record anything.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",

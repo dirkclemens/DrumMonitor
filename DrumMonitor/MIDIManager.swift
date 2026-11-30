@@ -19,16 +19,16 @@ struct MIDIMessage {
     var drumPad: String {
         // Common MIDI drum map (General MIDI Level 1)
         switch note {
-        case 36: return "Kick Drum"
-        case 38, 40: return "Snare Drum"
-        case 42, 44: return "Hi-Hat"
-        case 46: return "Open Hi-Hat"
-        case 41, 43: return "Low Tom"
-        case 45, 47: return "Mid Tom"
-        case 48, 50: return "High Tom"
-        case 49, 57: return "Crash Cymbal"
-        case 51, 59: return "Ride Cymbal"
-        default: return "Drum \(note)"
+        case 36: return String(localized: "Kick Drum")
+        case 38, 40: return String(localized: "Snare Drum")
+        case 42, 44: return String(localized: "Hi-Hat")
+        case 46: return String(localized: "Open Hi-Hat")
+        case 41, 43: return String(localized: "Low Tom")
+        case 45, 47: return String(localized: "Mid Tom")
+        case 48, 50: return String(localized: "High Tom")
+        case 49, 57: return String(localized: "Crash Cymbal")
+        case 51, 59: return String(localized: "Ride Cymbal")
+        default: return String(localized: "Drum \(note)")
         }
     }
 }
@@ -216,6 +216,14 @@ enum PracticeMode: String, CaseIterable, Identifiable {
     case ghost = "Ghost"
 
     var id: String { rawValue }
+
+    /// Name shown in the UI (the raw value stays untranslated).
+    var title: String {
+        switch self {
+        case .normal: String(localized: "Normal", comment: "Practice mode")
+        case .ghost: String(localized: "Ghost", comment: "Practice mode: ghost notes")
+        }
+    }
 }
 
 // MIDI Packet List Iterator Helper

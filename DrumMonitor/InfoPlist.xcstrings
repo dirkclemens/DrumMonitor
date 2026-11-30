@@ -1,0 +1,17 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "NSMicrophoneUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DrumMonitor spielt den Metronomklick über das Audiosystem ab und nimmt nichts auf."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

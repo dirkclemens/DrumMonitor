@@ -77,7 +77,7 @@ struct MetronomeView: View {
                 // Start/Stop Button + Volume Slider
                 HStack(spacing: 12) {
                     Button(action: toggleMetronome) {
-                        Text(isRunning ? "Stop" : "Start")
+                        (isRunning ? Text("Stop") : Text("Start"))
                             .font(.headline)
                             .foregroundColor(.white)
                     }
@@ -261,7 +261,7 @@ struct MetronomeView: View {
         if inputHitBPM > 0.5 {
             return "\(Int(inputHitBPM)) BPM (pad hits)"
         }
-        return "No pad hits"
+        return String(localized: "No pad hits")
     }
 
     private func shouldPlayMetronomeAudio() -> Bool {
