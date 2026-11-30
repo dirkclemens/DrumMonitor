@@ -5,6 +5,7 @@
 //  Created by Dirk Clemens on 26.11.25.
 //
 
+import AboutKit
 import SwiftUI
 
 @main
@@ -19,6 +20,9 @@ struct DrumMonitorApp: App {
         WindowGroup {
             ContentView()
                 .environmentObject(midiManager)
+        }
+        .commands {
+            AboutCommands(configuration: .app)
         }
     }
 }
