@@ -27,6 +27,7 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			files = (
 				592A4F2AA8EC7F753D8B63D1 /* AboutKit in Frameworks */,
+				7E1A0C4D2B9F4E0100AA0001 /* UpdateKit in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -75,6 +76,7 @@
 			productType = "com.apple.product-type.application";
 			packageProductDependencies = (
 				51AB4545E2DF56B6F63ABEDF /* AboutKit */,
+				7E1A0C4D2B9F4E0100AA0002 /* UpdateKit */,
 			);
 		};
 /* End PBXNativeTarget section */
@@ -111,6 +113,7 @@
 			);
 			packageReferences = (
 				9B99A886A11E47CE7D4E6DD8 /* XCRemoteSwiftPackageReference "AboutKit" */,
+				7E1A0C4D2B9F4E0100AA0003 /* XCLocalSwiftPackageReference "../UpdateKit" */,
 			);
 		};
 /* End PBXProject section */
@@ -296,6 +299,7 @@
 				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = BXZ479CGUZ;
 				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = YES;
@@ -336,6 +340,7 @@
 				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = BXZ479CGUZ;
 				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = YES;
@@ -392,7 +397,18 @@
 			package = 9B99A886A11E47CE7D4E6DD8 /* XCRemoteSwiftPackageReference "AboutKit" */;
 			productName = AboutKit;
 		};
+		7E1A0C4D2B9F4E0100AA0002 /* UpdateKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = UpdateKit;
+		};
 /* End XCSwiftPackageProductDependency section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		7E1A0C4D2B9F4E0100AA0003 /* XCLocalSwiftPackageReference "../UpdateKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../UpdateKit;
+		};
+/* End XCLocalSwiftPackageReference section */
 
 /* Begin XCRemoteSwiftPackageReference section */
 		9B99A886A11E47CE7D4E6DD8 /* XCRemoteSwiftPackageReference "AboutKit" */ = {
@@ -407,6 +423,7 @@
 
 /* Begin PBXBuildFile section */
 		592A4F2AA8EC7F753D8B63D1 /* AboutKit in Frameworks */ = {isa = PBXBuildFile; productRef = 51AB4545E2DF56B6F63ABEDF /* AboutKit */; };
+		7E1A0C4D2B9F4E0100AA0001 /* UpdateKit in Frameworks */ = {isa = PBXBuildFile; productRef = 7E1A0C4D2B9F4E0100AA0002 /* UpdateKit */; };
 /* End PBXBuildFile section */
 	};
 	rootObject = 43CDF3A82ED779D600D9E202 /* Project object */;

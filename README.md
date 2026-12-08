@@ -24,6 +24,7 @@ DrumMonitor is a macOS SwiftUI app for MIDI drum timing practice. It listens to 
   - window size and position
   - phase view history mode/settings
   - metronome BPM and volume
+- Tells you when a new version is available, with a link to the download
 
 ## Requirements
 

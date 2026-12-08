@@ -7,13 +7,14 @@
 
 import AboutKit
 import SwiftUI
+import UpdateKit
 
 @main
 struct DrumMonitorApp: App {
     @StateObject private var midiManager = MIDIManager()
 
     init() {
-        UpdateChecker.checkForUpdate()
+        Updater.shared.start(.app)
     }
 
     var body: some Scene {
@@ -23,6 +24,7 @@ struct DrumMonitorApp: App {
         }
         .commands {
             AboutCommands(configuration: .app)
+            UpdateCommands()
         }
     }
 }
